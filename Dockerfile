@@ -1,5 +1,5 @@
 # checkov:skip=CKV_DOCKER_3
-FROM factoriotools/factorio:2.1.25
+FROM factoriotools/factorio:2.1.26
 
 COPY ./entrypoint.sh /entrypoint.sh
 
